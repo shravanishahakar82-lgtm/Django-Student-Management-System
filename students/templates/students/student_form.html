@@ -1,0 +1,181 @@
+
+
+{% extends 'students/base.html' %}
+ 
+{% block title %}{{ title }} | StudentHub{% endblock %}
+ 
+{% block content %}
+ 
+<section class="page-banner">
+    <div class="container">
+        <h1>{{ title }}</h1>
+        <p>Manage student information easily.</p>
+    </div>
+</section>
+ 
+<section class="container student-section">
+ 
+    <div class="row justify-content-center">
+ 
+        <div class="col-lg-8">
+ 
+            <div class="card shadow border-0">
+ 
+                <div class="card-header bg-primary text-white py-3">
+ 
+                    <h4 class="mb-0">
+                        <i class="bi bi-person-plus-fill"></i>
+                        Student Information
+                    </h4>
+ 
+                </div>
+ 
+                <div class="card-body p-4">
+ 
+                    <form method="POST">
+ 
+                        {% csrf_token %}
+ 
+                        {% for field in form %}
+ 
+                        <div class="mb-3">
+ 
+                            <label class="form-label fw-semibold">
+                                {{ field.label }}
+                            </label>
+ 
+                            {{ field }}
+ 
+                            {% if field.errors %}
+ 
+                            <div class="text-danger small mt-1">
+                                {{ field.errors }}
+                            </div>
+ 
+                            {% endif %}
+ 
+                        </div>
+ 
+                        {% endfor %}
+ 
+                        <div class="d-flex gap-2 mt-4">
+ 
+                            <button type="submit"
+                                    class="btn btn-primary">
+ 
+                                <i class="bi bi-check-circle"></i>
+                                Save Student
+ 
+                            </button>
+ 
+                            <a href="{% url 'student_list' %}"
+                               class="btn btn-secondary">
+ 
+                                Cancel
+ 
+                            </a>
+ 
+                        </div>
+ 
+                    </form>
+ 
+                </div>
+ 
+            </div>
+ 
+        </div>
+ 
+    </div>
+ 
+</section>
+ 
+{% endblock %}
+ 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

@@ -1,0 +1,263 @@
+ 
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f5f7fc;
+    color: #263248;
+}
+ 
+.custom-navbar {
+    background: #172554;
+    padding: 16px 0;
+}
+ 
+.navbar-brand {
+    font-size: 25px;
+}
+ 
+.navbar-nav .nav-link {
+    color: white;
+    margin: 0 10px;
+}
+ 
+.navbar-nav .nav-link:hover {
+    color: #93c5fd;
+}
+ 
+.hero-section {
+    background: linear-gradient(120deg, #172554, #1d4ed8);
+    color: white;
+    padding: 85px 0;
+}
+ 
+.hero-label {
+    display: inline-block;
+    background: #ffffff25;
+    padding: 10px 16px;
+    border-radius: 30px;
+    font-size: 12px;
+    letter-spacing: 2px;
+}
+ 
+.hero-title {
+    font-size: 45px;
+    font-weight: bold;
+    margin-top: 20px;
+}
+ 
+.hero-title span {
+    display: block;
+    color: #93c5fd;
+}
+ 
+.hero-description {
+    color: #dbeafe;
+    font-size: 17px;
+    margin: 20px 0 30px;
+    line-height: 1.8;
+}
+ 
+.hero-icon-box {
+    background: #ffffff20;
+    border: 1px solid #ffffff50;
+    border-radius: 25px;
+    padding: 45px 20px;
+}
+ 
+.hero-icon-box i {
+    font-size: 100px;
+    color: #bfdbfe;
+}
+ 
+.stats-section {
+    margin-top: 35px;
+}
+ 
+.stat-card {
+    background: white;
+    padding: 30px;
+    border-radius: 15px;
+    text-align: center;
+    box-shadow: 0 5px 20px #0000000d;
+    transition: 0.3s;
+}
+ 
+.stat-card:hover,
+.feature-card:hover,
+.course-card:hover {
+    transform: translateY(-7px);
+}
+ 
+.stat-card i {
+    font-size: 35px;
+    color: #2563eb;
+}
+ 
+.stat-card h2 {
+    font-size: 35px;
+    font-weight: bold;
+    margin-top: 15px;
+}
+ 
+.stat-card p {
+    color: #64748b;
+}
+ 
+.features-section {
+    padding-top: 75px;
+    padding-bottom: 75px;
+}
+ 
+.feature-card {
+    background: white;
+    border-radius: 15px;
+    padding: 30px;
+    height: 100%;
+    box-shadow: 0 5px 20px #0000000d;
+    transition: 0.3s;
+}
+ 
+.feature-card i {
+    font-size: 40px;
+    color: #2563eb;
+}
+ 
+.feature-card h4 {
+    margin-top: 20px;
+    font-weight: bold;
+}
+ 
+.feature-card p {
+    color: #64748b;
+}
+ 
+.feature-card a {
+    color: #2563eb;
+    font-weight: bold;
+    text-decoration: none;
+}
+ 
+.page-banner {
+    background: linear-gradient(120deg, #172554, #2563eb);
+    color: white;
+    padding: 60px 0;
+    text-align: center;
+}
+ 
+.page-banner h1 {
+    font-size: 40px;
+    font-weight: bold;
+}
+ 
+.page-banner p {
+    color: #dbeafe;
+}
+ 
+.about-section,
+.student-section,
+.courses-section {
+    padding-top: 60px;
+    padding-bottom: 70px;
+}
+ 
+.about-icon {
+    background: #dbeafe;
+    color: #2563eb;
+    border-radius: 20px;
+    min-height: 280px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+ 
+.about-icon i {
+    font-size: 120px;
+}
+ 
+.technology-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 20px;
+}
+ 
+.technology-list span {
+    background: #dbeafe;
+    color: #1d4ed8;
+    padding: 9px 15px;
+    border-radius: 20px;
+}
+ 
+.student-table {
+    background: white;
+    padding: 15px;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px #0000000d;
+}
+ 
+.student-table thead th {
+    background: #172554;
+    color: white;
+    padding: 17px;
+}
+ 
+.student-table tbody td {
+    padding: 17px;
+}
+ 
+.course-card {
+    background: white;
+    padding: 30px;
+    border-radius: 18px;
+    height: 100%;
+    box-shadow: 0 5px 20px #0000000d;
+    transition: 0.3s;
+}
+ 
+.course-icon {
+    width: 65px;
+    height: 65px;
+    background: #dbeafe;
+    color: #2563eb;
+    border-radius: 15px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 30px;
+    margin-bottom: 20px;
+}
+ 
+.course-card p {
+    color: #64748b;
+    line-height: 1.7;
+}
+ 
+.course-duration {
+    background: #f1f5f9;
+    padding: 8px 12px;
+    border-radius: 20px;
+}
+ 
+.footer-section {
+    background: #172554;
+    color: white;
+    padding: 35px 0;
+}
+ 
+.footer-section p {
+    color: #cbd5e1;
+}
+ 
+@media (max-width: 768px) {
+    .hero-title {
+        font-size: 34px;
+    }
+ 
+    .hero-section {
+        padding: 55px 0;
+    }
+ 
+    .hero-icon-box {
+        margin-top: 30px;
+    }
+}

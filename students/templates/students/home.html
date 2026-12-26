@@ -1,0 +1,116 @@
+ 
+{% extends 'students/base.html' %}
+ 
+{% block title %}Home | StudentHub{% endblock %}
+ 
+{% block content %}
+ 
+<section class="hero-section">
+    <div class="container">
+        <div class="row align-items-center">
+ 
+            <div class="col-lg-7">
+ 
+                <span class="hero-label">WELCOME TO STUDENTHUB</span>
+ 
+                <h1 class="hero-title">
+                    Manage Students.
+                    <span>Build Better Futures.</span>
+                </h1>
+ 
+                <p class="hero-description">
+                    A smart platform to manage student information,
+                    courses and academic activities.
+                </p>
+ 
+                <a href="{% url 'student_list' %}" class="btn btn-light btn-lg">
+                    Explore Students →
+                </a>
+ 
+            </div>
+ 
+            <div class="col-lg-5 text-center">
+                <div class="hero-icon-box">
+                    <i class="bi bi-mortarboard-fill"></i>
+                    <h3>StudentHub</h3>
+                    <p>Learning • Growth • Success</p>
+                </div>
+            </div>
+ 
+        </div>
+    </div>
+</section>
+ 
+<section class="container stats-section">
+ 
+    <div class="row g-4">
+ 
+        <div class="col-md-4">
+            <div class="stat-card">
+                <i class="bi bi-people-fill"></i>
+                <h2>{{ total_students }}</h2>
+                <p>Total Students</p>
+            </div>
+        </div>
+ 
+        <div class="col-md-4">
+            <div class="stat-card">
+                <i class="bi bi-book-fill"></i>
+                <h2>{{ total_courses }}</h2>
+                <p>Total Courses</p>
+            </div>
+        </div>
+ 
+        <div class="col-md-4">
+            <div class="stat-card">
+                <i class="bi bi-person-workspace"></i>
+                <h2>{{ total_trainers }}</h2>
+                <p>Expert Trainers</p>
+            </div>
+        </div>
+ 
+    </div>
+ 
+</section>
+ 
+<section class="container features-section">
+ 
+    <div class="text-center mb-5">
+        <h2>Everything in One Place</h2>
+        <p>Manage your educational activities easily.</p>
+    </div>
+ 
+    <div class="row g-4">
+ 
+        <div class="col-md-4">
+            <div class="feature-card">
+                <i class="bi bi-people"></i>
+                <h4>Student Management</h4>
+                <p>Manage student information in one place.</p>
+                <a href="{% url 'student_list' %}">View Students →</a>
+            </div>
+        </div>
+ 
+        <div class="col-md-4">
+            <div class="feature-card">
+                <i class="bi bi-journal-bookmark"></i>
+                <h4>Course Management</h4>
+                <p>Explore available learning programs.</p>
+                <a href="{% url 'courses' %}">View Courses →</a>
+            </div>
+        </div>
+ 
+        <div class="col-md-4">
+            <div class="feature-card">
+                <i class="bi bi-building"></i>
+                <h4>About Us</h4>
+                <p>Learn about our education platform.</p>
+                <a href="{% url 'about' %}">Know More →</a>
+            </div>
+        </div>
+ 
+    </div>
+ 
+</section>
+ 
+{% endblock %}

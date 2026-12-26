@@ -1,0 +1,54 @@
+
+{% extends 'students/base.html' %}
+ 
+{% block title %}Courses | StudentHub{% endblock %}
+ 
+{% block content %}
+ 
+<section class="page-banner">
+    <div class="container">
+        <h1>Our Courses</h1>
+        <p>Choose your learning path.</p>
+    </div>
+</section>
+ 
+<section class="container courses-section">
+ 
+    <div class="row g-4">
+ 
+        {% for course in courses %}
+ 
+        <div class="col-md-6 col-lg-4">
+ 
+            <div class="course-card">
+ 
+                <div class="course-icon">
+                    <i class="bi {{ course.icon }}"></i>
+                </div>
+ 
+                <h4>{{ course.name }}</h4>
+ 
+                <p>{{ course.description }}</p>
+ 
+                <span class="course-duration">
+                    <i class="bi bi-clock"></i>
+                    {{ course.duration }}
+                </span>
+ 
+            </div>
+ 
+        </div>
+ 
+        {% empty %}
+ 
+        <div class="col-12 text-center">
+            No courses available.
+        </div>
+ 
+        {% endfor %}
+ 
+    </div>
+ 
+</section>
+ 
+{% endblock %}

@@ -1,0 +1,178 @@
+
+{% extends 'students/base.html' %}
+ 
+{% block title %}Students | StudentHub{% endblock %}
+ 
+{% block content %}
+ 
+<section class="page-banner">
+    <div class="container">
+        <h1>Our Students</h1>
+        <p>Explore our student community.</p>
+    </div>
+</section>
+ 
+<section class="container student-section">
+ 
+    <!-- Header -->
+ 
+    <div class="d-flex justify-content-between align-items-center mb-4">
+ 
+        <div>
+            <h2>Student Directory</h2>
+            <p>All registered students</p>
+        </div>
+ 
+        <div>
+ 
+            <span class="badge bg-primary fs-6">
+                Total: {{ students|length }}
+            </span>
+ 
+            <a href="{% url 'add_student' %}"
+               class="btn btn-success ms-2">
+ 
+                <i class="bi bi-person-plus-fill"></i>
+                Add Student
+ 
+            </a>
+ 
+        </div>
+ 
+    </div>
+ 
+ 
+    <!-- Search Form -->
+ 
+    <form method="GET" class="mb-4">
+ 
+        <div class="input-group">
+ 
+            <input type="text"
+                   name="search"
+                   class="form-control"
+                   placeholder="Search student by name..."
+                   value="{{ search }}">
+ 
+            <button type="submit" class="btn btn-primary">
+ 
+                <i class="bi bi-search"></i>
+                Search
+ 
+            </button>
+ 
+            <a href="{% url 'student_list' %}"
+               class="btn btn-secondary">
+ 
+                Reset
+ 
+            </a>
+ 
+        </div>
+ 
+    </form>
+ 
+ 
+    <!-- Student Table -->
+ 
+    <div class="table-responsive student-table">
+ 
+        <table class="table table-hover align-middle">
+ 
+            <thead>
+                <tr>
+ 
+                    <th>ID</th>
+                    <th>Name</th>
+                    <th>Email</th>
+                    <th>Age</th>
+                    <th>Course</th>
+                    <th>City</th>
+                    <th>Status</th>
+                    <th>Actions</th>
+ 
+                </tr>
+            </thead>
+ 
+ 
+            <tbody>
+ 
+                {% for student in students %}
+ 
+                <tr>
+ 
+                    <td>{{ student.id }}</td>
+ 
+                    <td>
+                        <i class="bi bi-person-circle text-primary"></i>
+                        {{ student.name }}
+                    </td>
+ 
+                    <td>{{ student.email }}</td>
+ 
+                    <td>{{ student.age }}</td>
+ 
+                    <td>{{ student.course }}</td>
+ 
+                    <td>{{ student.city }}</td>
+ 
+                    <td>
+                        <span class="badge bg-success">
+                            Active
+                        </span>
+                    </td>
+ 
+                    <td>
+ 
+                        <!-- Edit Button -->
+ 
+                        <a href="{% url 'edit_student' student.id %}"
+                           class="btn btn-sm btn-warning">
+ 
+                            <i class="bi bi-pencil-square"></i>
+                            Edit
+ 
+                        </a>
+ 
+ 
+                        <!-- Delete Button -->
+ 
+                        <a href="{% url 'delete_student' student.id %}"
+                           class="btn btn-sm btn-danger">
+ 
+                            <i class="bi bi-trash"></i>
+                            Delete
+ 
+                        </a>
+ 
+                    </td>
+ 
+                </tr>
+ 
+                {% empty %}
+ 
+                <tr>
+ 
+                    <td colspan="8" class="text-center py-4">
+ 
+                        <i class="bi bi-person-x fs-3"></i>
+ 
+                        <p class="mb-0 mt-2">
+                            No students available.
+                        </p>
+ 
+                    </td>
+ 
+                </tr>
+ 
+                {% endfor %}
+ 
+            </tbody>
+ 
+        </table>
+ 
+    </div>
+ 
+</section>
+ 
+{% endblock %}
